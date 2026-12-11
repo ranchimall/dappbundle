@@ -23,6 +23,7 @@
       rmIncorporationId: "FKNW5eCCp2SnJMJ6pLLpUCvk5hAage8Jtk",
       ribcId: "FDaX363r1ooANA9A2erhehhigNTnidq3o4",
       RM_CertificateIssuer_id: "FFCpiaZi31TpbYw5q5VNk8qJMeDiTLgsrE",
+      RM_OfferLetterIssuer_id: "FC2tbYxK5J7GDLiW94DhvfqFLpSjyQDc4F",
     }
   </script>
   <script src="scripts/lib.js"></script>
@@ -45,6 +46,19 @@
         </path>
       </svg>
       <h1>RanchiMall Certificates</h1>
+      <div class="header-menu">
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <nav class="menu-dropdown hidden">
+          <a href="#/offer_letters" class="menu-item">Offer Letters</a>
+        </nav>
+      </div>
     </header>
     <sm-input id="search_certificates" placeholder="FLO/BTC address or name" type="search">
       <svg slot="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -57,6 +71,42 @@
     <ul id="issued_cert_list" class="observe-empty-state"></ul>
     <div class="empty-state" style="text-align:center; padding: 3rem 1.5rem">
       <p>No related certificates issued yet</p>
+    </div>
+  </section>
+  <section id="offer_letters" class="page hidden">
+    <header>
+      <svg class="icon rm-logo" viewBox="0 0 27.25 32">
+        <title>RanchiMall</title>
+        <path
+          d="M27.14,30.86c-.74-2.48-3-4.36-8.25-6.94a20,20,0,0,1-4.2-2.49,6,6,0,0,1-1.25-1.67,4,4,0,0,1,0-2.26c.37-1.08.79-1.57,3.89-4.55a11.66,11.66,0,0,0,3.34-4.67,6.54,6.54,0,0,0,.05-2.82C20,3.6,18.58,2,16.16.49c-.89-.56-1.29-.64-1.3-.24a3,3,0,0,1-.3.72l-.3.55L13.42.94C13,.62,12.4.26,12.19.15c-.4-.2-.73-.18-.72.05a9.39,9.39,0,0,1-.61,1.33s-.14,0-.27-.13C8.76.09,8-.27,8,.23A11.73,11.73,0,0,1,6.76,2.6C4.81,5.87,2.83,7.49.77,7.49c-.89,0-.88,0-.61,1,.22.85.33.92,1.09.69A5.29,5.29,0,0,0,3,8.33c.23-.17.45-.29.49-.26a2,2,0,0,1,.22.63A1.31,1.31,0,0,0,4,9.34a5.62,5.62,0,0,0,2.27-.87L7,8l.13.55c.19.74.32.82,1,.65a7.06,7.06,0,0,0,3.46-2.47l.6-.71-.06.64c-.17,1.63-1.3,3.42-3.39,5.42L6.73,14c-3.21,3.06-3,5.59.6,8a46.77,46.77,0,0,0,4.6,2.41c.28.13,1,.52,1.59.87,3.31,2,4.95,3.92,4.95,5.93a2.49,2.49,0,0,0,.07.77h0c.09.09,0,.1.9-.14a2.61,2.61,0,0,0,.83-.32,3.69,3.69,0,0,0-.55-1.83A11.14,11.14,0,0,0,17,26.81a35.7,35.7,0,0,0-5.1-2.91C9.37,22.64,8.38,22,7.52,21.17a3.53,3.53,0,0,1-1.18-2.48c0-1.38.71-2.58,2.5-4.23,2.84-2.6,3.92-3.91,4.67-5.65a3.64,3.64,0,0,0,.42-2A3.37,3.37,0,0,0,13.61,5l-.32-.74.29-.48c.17-.27.37-.63.46-.8l.15-.3.44.64a5.92,5.92,0,0,1,1,2.81,5.86,5.86,0,0,1-.42,1.94c0,.12-.12.3-.15.4a9.49,9.49,0,0,1-.67,1.1,28,28,0,0,1-4,4.29C8.62,15.49,8.05,16.44,8,17.78a3.28,3.28,0,0,0,1.11,2.76c.95,1,2.07,1.74,5.25,3.32,3.64,1.82,5.22,2.9,6.41,4.38A4.78,4.78,0,0,1,21.94,31a3.21,3.21,0,0,0,.14.92,1.06,1.06,0,0,0,.43-.05l.83-.22.46-.12-.06-.46c-.21-1.53-1.62-3.25-3.94-4.8a37.57,37.57,0,0,0-5.22-2.82A13.36,13.36,0,0,1,11,21.19a3.36,3.36,0,0,1-.8-4.19c.41-.85.83-1.31,3.77-4.15,2.39-2.31,3.43-4.13,3.43-6a5.85,5.85,0,0,0-2.08-4.29c-.23-.21-.44-.43-.65-.65A2.5,2.5,0,0,1,15.27.69a10.6,10.6,0,0,1,2.91,2.78A4.16,4.16,0,0,1,19,6.16a4.91,4.91,0,0,1-.87,3c-.71,1.22-1.26,1.82-4.27,4.67a9.47,9.47,0,0,0-2.07,2.6,2.76,2.76,0,0,0-.33,1.54,2.76,2.76,0,0,0,.29,1.47c.57,1.21,2.23,2.55,4.65,3.73a32.41,32.41,0,0,1,5.82,3.24c2.16,1.6,3.2,3.16,3.2,4.8a1.94,1.94,0,0,0,.09.76,4.54,4.54,0,0,0,1.66-.4C27.29,31.42,27.29,31.37,27.14,30.86ZM6.1,7h0a3.77,3.77,0,0,1-1.46.45L4,7.51l.68-.83a25.09,25.09,0,0,0,3-4.82A12,12,0,0,1,8.28.76c.11-.12.77.32,1.53,1l.63.58-.57.84A10.34,10.34,0,0,1,6.1,7Zm5.71-1.78A9.77,9.77,0,0,1,9.24,7.18h0a5.25,5.25,0,0,1-1.17.28l-.58,0,.65-.78a21.29,21.29,0,0,0,2.1-3.12c.22-.41.42-.76.44-.79s.5.43.9,1.24L12,5ZM13.41,3a2.84,2.84,0,0,1-.45.64,11,11,0,0,1-.9-.91l-.84-.9.19-.45c.34-.79.39-.8,1-.31A9.4,9.4,0,0,1,13.8,2.33q-.18.34-.39.69Z">
+        </path>
+      </svg>
+      <h1>RanchiMall Offer Letters</h1>
+      <div class="header-menu">
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <nav class="menu-dropdown hidden">
+          <a href="#/home" class="menu-item">Certificates</a>
+        </nav>
+      </div>
+    </header>
+    <sm-input id="search_offer_letters" placeholder="FLO/BTC address or name" type="search">
+      <svg slot="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        class="feather feather-search">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </sm-input>
+    <ul id="issued_offer_list" class="observe-empty-state"></ul>
+    <div class="empty-state" style="text-align:center; padding: 3rem 1.5rem">
+      <p>No related offer letters issued yet</p>
     </div>
   </section>
   <script>
@@ -118,7 +168,14 @@
       switch (pageId) {
         case 'home':
           getRef('search_certificates').focusIn()
-          renderElem(getRef('issued_cert_list'), html`${[...floGlobals.validCerts.values()].map(cert => render.issuedCertCard(cert))}`)
+          renderElem(getRef('issued_cert_list'), html`${getDocsOfType(false).map(cert => render.issuedCertCard(cert))}`)
+          if (subPageId1 && params) {
+            render.certificate(params.id)
+          }
+          break;
+        case 'offer_letters':
+          getRef('search_offer_letters').focusIn()
+          renderElem(getRef('issued_offer_list'), html`${getDocsOfType(true).map(cert => render.issuedCertCard(cert))}`)
           if (subPageId1 && params) {
             render.certificate(params.id)
           }
@@ -226,9 +283,23 @@
       readTx().then(() => {
         routeTo(window.location.hash);
       })
-      getRef('search_certificates').addEventListener('input', e => {
+      setupSearch('search_certificates', 'issued_cert_list', false)
+      setupSearch('search_offer_letters', 'issued_offer_list', true)
+      document.addEventListener('keydown', e => {
+        if (e.key === '/') {
+          e.preventDefault();
+          getRef(appState.currentPage === 'offer_letters' ? 'search_offer_letters' : 'search_certificates').focusIn()
+        }
+      })
+    }
+    // certificates (isOfferLetter = false) or offer letters (isOfferLetter = true)
+    function getDocsOfType(isOfferLetter) {
+      return [...floGlobals.validCerts.values()].filter(cert => !!cert.isOfferLetter === isOfferLetter)
+    }
+    function setupSearch(inputId, listId, isOfferLetter) {
+      getRef(inputId).addEventListener('input', e => {
         const searchQuery = e.target.value.trim().toLowerCase();
-        const filteredCerts = [...floGlobals.validCerts.values()].filter(cert => {
+        const filteredCerts = getDocsOfType(isOfferLetter).filter(cert => {
           return cert.name.toLowerCase().includes(searchQuery) || cert.floId.toLowerCase().includes(searchQuery) || cert.btcId.toLowerCase().includes(searchQuery)
         })
         // sort filtered by relevance
@@ -244,13 +315,7 @@
           }
           return 0
         })
-        renderElem(getRef('issued_cert_list'), html`${filteredCerts.map(cert => render.issuedCertCard(cert))}`)
-      })
-      document.addEventListener('keydown', e => {
-        if (e.key === '/') {
-          e.preventDefault();
-          getRef('search_certificates').focusIn()
-        }
+        renderElem(getRef(listId), html`${filteredCerts.map(cert => render.issuedCertCard(cert))}`)
       })
     }
     // return string between two strings
@@ -267,7 +332,7 @@
     }
     const render = {
       issuedCertCard(details) {
-        const { data, txid, name, floId, btcId, certType, time, verificationLink } = details
+        const { data, txid, name, floId, btcId, certType, time, verificationLink, isOfferLetter } = details
         return html`
           <li class="cert-card">
             <div class="flex align-items-center space-between">
@@ -281,16 +346,22 @@
             </div>
             <div class="flex align-items-center gap-0-5">
               <a href=${`${floBlockchainAPI.current_server}tx/${txid}`} target="_blank" class="button">View on blockchain</a>
-              <a href=${verificationLink} target="_blank" class="button margin-left-auto">Verify</a>
-              <button class="download-button button button--primary" data-txid=${txid}>
+              ${verificationLink ? html`<a href=${verificationLink} target="_blank" class="button margin-left-auto">Verify</a>` : ''}
+              <button class=${`download-button button button--primary${verificationLink ? '' : ' margin-left-auto'}`} data-txid=${txid}>
                 <svg class="icon" xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24" height="24px" viewBox="0 0 24 24" width="24px" fill="#000000"><g><rect fill="none" height="24" width="24"/></g><g><path d="M18,15v3H6v-3H4v3c0,1.1,0.9,2,2,2h12c1.1,0,2-0.9,2-2v-3H18z M17,11l-1.41-1.41L13,12.17V4h-2v8.17L8.41,9.59L7,11l5,5 L17,11z"/></g></svg>
-                </button>
+                ${isOfferLetter ? 'Download' : ''}</button>
           </div>
           </li>
         `;
       },
       certificate(txid, downloadButton) {
-        const { data, time, name, floId, certType, isNewer, certPara, verificationLink } = floGlobals.validCerts.get(txid)
+        const { data, time, name, floId, certType, isNewer, certPara, collegeInfo, verificationLink, issuerId, isOfferLetter } = floGlobals.validCerts.get(txid)
+        const qrLink = verificationLink || `${floBlockchainAPI.current_server}tx/${txid}`
+        const introText = isOfferLetter
+          ? "RanchiMall, a blockchain incorporated entity, makes an offer to"
+          : "RanchiMall, a blockchain incorporated entity certifies that"
+        const issuerLabel = isOfferLetter ? "OFFER LETTER ISSUER ADDRESS" : "CERTIFICATE ISSUER ADDRESS"
+        const scanText = isOfferLetter ? "Scan to verify this offer letter" : "Scan to verify this certificate"
         let paraSplitWord
         let certificateVerification = ''
         switch (certType) {
@@ -319,7 +390,11 @@
         certPdf.addImage(certBg, "PNG", 0, 0, 1400, 980);
         const rmLogo = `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`;
         certPdf.addImage(rmLogo, "PNG", 680, 126, 40, 40);
-        certPdf.setDrawColor(255, 215, 0);
+        if (isOfferLetter) {
+          certPdf.setDrawColor(30, 100, 220); // blue for offer letters
+        } else {
+          certPdf.setDrawColor(255, 215, 0);  // yellow for certificates
+        }
         certPdf.setLineWidth(8);
         certPdf.rect(60, 60, 1280, 860, 'S');
         certPdf.setLineWidth(6);
@@ -330,7 +405,7 @@
         certPdf.setFont('times', 'normal');
         certPdf.setFontSize(18);
         certPdf.text(`Issued: ${getFormattedTime(time, 'date-only')}`, 700, 254, { align: 'center' }); // issued date
-        certPdf.text("RanchiMall, a blockchain incorporated entity certifies that", 700, 310, { align: 'center' });
+        certPdf.text(introText, 700, 310, { align: 'center', maxWidth: 1000 });
         certPdf.setFont('times', 'bold');
         certPdf.setFontSize(56);
         certPdf.text(name.toUpperCase(), 700, 380, { align: 'center' }); // name
@@ -338,20 +413,23 @@
         certPdf.setFontSize(18);
         certPdf.text("FLO Address", 700, 420, { align: 'center' });
         certPdf.text(floId, 700, 444, { align: 'center' }); // flo address
-        certPdf.text(remarks, 700, 500, { align: 'center', maxWidth: '1000', lineHeightFactor: 1.5 });
+        if (collegeInfo) {
+          certPdf.text(collegeInfo, 700, 472, { align: 'center', maxWidth: 1000 });
+        }
+        certPdf.text(remarks, 700, collegeInfo ? 516 : 500, { align: 'center', maxWidth: '1000', lineHeightFactor: 1.5 });
         certPdf.setFontSize(14);
-        certPdf.text("CERTIFICATE ISSUER ADDRESS", 160, 786);
+        certPdf.text(issuerLabel, 160, 786);
         certPdf.setFontSize(18);
-        certPdf.text("FFCpiaZi31TpbYw5q5VNk8qJMeDiTLgsrE", 160, 810);
+        certPdf.text(issuerId, 160, 810);
         certPdf.setFontSize(14);
         certPdf.text("INTERNSHIP CONTRACT ADDRESS", 1240, 786, { align: 'right' });
         certPdf.setFontSize(18);
         certPdf.text(floGlobals.ribcId, 1240, 810, { align: 'right' });
-        certPdf.text("Scan to verify this certificate", 700, 832, { align: 'center' });
-        certPdf.textWithLink(`FLO Transaction ID: ${txid}`, 700, 860, { align: 'center', url: verificationLink });
+        certPdf.text(scanText, 700, 832, { align: 'center' });
+        certPdf.textWithLink(`FLO Transaction ID: ${txid}`, 700, 860, { align: 'center', url: qrLink });
         // jspdf add svg 
         let svgNode = QRCode({
-          msg: verificationLink,
+          msg: qrLink,
           dim: 160
         });
         const svgData = new XMLSerializer().serializeToString(svgNode);
@@ -367,7 +445,7 @@
           certPdf.save(`RanchiMall ${certType.toLowerCase()} for ${name}.pdf`, { returnPromise: true }).then(() => {
             if (downloadButton) {
               downloadButton.disabled = false;
-              downloadButton.lastChild.textContent = "";
+              downloadButton.lastChild.textContent = isOfferLetter ? "Download" : "";
             }
           });
         };
@@ -377,22 +455,47 @@
 
     floGlobals.validCerts = new Map()
     function readTx() {
+      const certificatesRead = floBlockchainAPI.readData(floGlobals.RM_CertificateIssuer_id, {
+        sentOnly: true,
+        tx: true,
+        receivers: [floGlobals.rmIncorporationId, floGlobals.ribcId],
+        filter: d => d.startsWith('CERTIFICATE OF')
+      })
+      const offerLettersRead = floBlockchainAPI.readData(floGlobals.RM_OfferLetterIssuer_id, {
+        sentOnly: true,
+        tx: true,
+        receivers: [floGlobals.rmIncorporationId, floGlobals.ribcId],
+        filter: d => d.startsWith('OFFER LETTER') || d.startsWith('INTERNSHIP OFFER')
+      })
       return new Promise((resolve, reject) => {
-        floBlockchainAPI.readData(floGlobals.RM_CertificateIssuer_id, {
-          sentOnly: true,
-          tx: true,
-          receivers: [floGlobals.rmIncorporationId, floGlobals.ribcId],
-          filter: d => d.startsWith('CERTIFICATE OF')
-        }).then(res => {
-          for (tx of res.items) {
+        // a failure in the offer letter lookup should not hide the certificates
+        Promise.all([certificatesRead, offerLettersRead.catch(err => { console.error(err); return { items: [] } })]).then(([certRes, offerRes]) => {
+          const items = [
+            ...certRes.items.map(tx => ({ tx, isOfferLetter: false, issuerId: floGlobals.RM_CertificateIssuer_id })),
+            ...offerRes.items.map(tx => ({ tx, isOfferLetter: true, issuerId: floGlobals.RM_OfferLetterIssuer_id }))
+          ].sort((a, b) => b.tx.time - a.tx.time)
+          for (const { tx, isOfferLetter, issuerId } of items) {
             const { time, txid } = tx;
             const floData = tx.data;
-            let name, floId, certType, certPara = ''
+            let name, floId, certType, certPara = '', collegeInfo = ''
             let isNewer = true
             // check if certificates are of newer format
             if (floData.includes('|')) {
-              [certType, floId, name, certPara] = floData.split('|')
+              const parts = floData.split('|')
+              if (isOfferLetter && parts.length >= 6) {
+                certType = parts[0]
+                floId = parts[1]
+                name = parts[2]
+                collegeInfo = `${parts[3].trim()} | ${parts[4].trim()}`
+                certPara = parts.slice(5).join('|')
+              } else if (isOfferLetter && parts.length === 5) {
+                [certType, floId, name, collegeInfo, certPara] = parts
+              } else {
+                [certType, floId, name, certPara] = parts
+              }
             } else {
+              // offer letters only exist in the newer, pipe separated format
+              if (isOfferLetter) continue;
               floId = floData.match(/\b\w{30,36}\b/)?.[0].trim()
               name = getBetween(floData, 'certifies that', 'FLO ID').replace(/(,|\s)+$/, '')
               certType = getFirstThreeWords(floData).trim()
@@ -413,10 +516,13 @@
               case "CERTIFICATE OF PARTICIPATION":
                 certificateVerification = 'participationCertificate';
                 break;
+              case "INTERNSHIP OFFER":
+                certificateVerification = 'internOfferLetter';
+                break;
             }
-            const verificationLink = `https://www.ranchimall.net/verify/?${certificateVerification}=${txid}`
+            const verificationLink = certificateVerification ? `https://www.ranchimall.net/verify/?${certificateVerification}=${txid}` : ''
             const btcId = btcOperator.convert.legacy2bech(floId)
-            floGlobals.validCerts.set(txid, { name, ...tx, floId, btcId, certType, isNewer, certPara, verificationLink })
+            floGlobals.validCerts.set(txid, { name, ...tx, floId, btcId, certType, isNewer, certPara, collegeInfo, verificationLink, issuerId, isOfferLetter })
           }
           resolve()
         }).catch(err => {
@@ -424,7 +530,7 @@
         })
       })
     }
-    getRef('issued_cert_list').addEventListener('click', e => {
+    function handleDownloadClick(e) {
       if (e.target.closest('.download-button')) {
         const downloadButton = e.target.closest('.download-button')
         downloadButton.disabled = true;
@@ -432,6 +538,27 @@
         setTimeout(() => {
           render.certificate(downloadButton.dataset.txid, downloadButton)
         }, 300);
+      }
+    }
+    getRef('issued_cert_list').addEventListener('click', handleDownloadClick)
+    getRef('issued_offer_list').addEventListener('click', handleDownloadClick)
+    document.addEventListener('click', (e) => {
+      const toggle = e.target.closest('.menu-toggle')
+      if (toggle) {
+        const menu = toggle.closest('.header-menu')
+        const dropdown = menu.querySelector('.menu-dropdown')
+        const willOpen = dropdown.classList.contains('hidden')
+        document.querySelectorAll('.menu-dropdown').forEach(el => el.classList.add('hidden'))
+        document.querySelectorAll('.menu-toggle').forEach(btn => btn.setAttribute('aria-expanded', 'false'))
+        if (willOpen) {
+          dropdown.classList.remove('hidden')
+          toggle.setAttribute('aria-expanded', 'true')
+        }
+        return
+      }
+      if (!e.target.closest('.menu-dropdown') || e.target.closest('.menu-item')) {
+        document.querySelectorAll('.menu-dropdown').forEach(el => el.classList.add('hidden'))
+        document.querySelectorAll('.menu-toggle').forEach(btn => btn.setAttribute('aria-expanded', 'false'))
       }
     })
   </script>
