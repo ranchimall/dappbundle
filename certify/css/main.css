@@ -110,12 +110,12 @@ button {
 }
 
 #home > *,
-#offer_letters > * {
+#internship_offers > * {
   width: min(100%, 56rem);
   margin: 0 auto;
 }
 #home header,
-#offer_letters header {
+#internship_offers header {
   position: relative;
   display: grid;
   width: 100%;
@@ -124,7 +124,7 @@ button {
   margin-bottom: -2rem;
 }
 #home header .header-menu,
-#offer_letters header .header-menu {
+#internship_offers header .header-menu {
   position: absolute;
   top: 1rem;
   right: 1rem;
@@ -134,7 +134,7 @@ button {
   z-index: 10;
 }
 #home header .menu-toggle,
-#offer_letters header .menu-toggle {
+#internship_offers header .menu-toggle {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -144,11 +144,11 @@ button {
   border-radius: 0.4rem;
 }
 #home header .menu-toggle:hover,
-#offer_letters header .menu-toggle:hover {
+#internship_offers header .menu-toggle:hover {
   background-color: rgba(255, 255, 255, 0.28);
 }
 #home header .menu-dropdown,
-#offer_letters header .menu-dropdown {
+#internship_offers header .menu-dropdown {
   margin-top: 0.4rem;
   background-color: rgba(var(--foreground-color), 1);
   border-radius: 0.5rem;
@@ -157,7 +157,7 @@ button {
   min-width: 10rem;
 }
 #home header .menu-item,
-#offer_letters header .menu-item {
+#internship_offers header .menu-item {
   display: block;
   padding: 0.75rem 1rem;
   text-decoration: none;
@@ -166,12 +166,12 @@ button {
   font-weight: 500;
 }
 #home header .menu-item:hover,
-#offer_letters header .menu-item:hover {
+#internship_offers header .menu-item:hover {
   background-color: rgba(var(--text-color), 0.06);
   color: var(--accent-color);
 }
 #home .rm-logo,
-#offer_letters .rm-logo {
+#internship_offers .rm-logo {
   margin-top: 10vmax;
   height: 2rem;
   justify-self: center;
@@ -183,7 +183,7 @@ button {
   fill: rgba(var(--foreground-color), 1);
 }
 #home h1,
-#offer_letters h1 {
+#internship_offers h1 {
   padding: 1rem;
   font-size: max(1.8rem, 3vw);
   text-align: center;

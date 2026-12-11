@@ -56,7 +56,7 @@
           </svg>
         </button>
         <nav class="menu-dropdown hidden">
-          <a href="#/offer_letters" class="menu-item">Internship Offers</a>
+          <a href="#/internship_offers" class="menu-item">Internship Offers</a>
         </nav>
       </div>
     </header>
@@ -73,7 +73,7 @@
       <p>No related certificates issued yet</p>
     </div>
   </section>
-  <section id="offer_letters" class="page hidden">
+  <section id="internship_offers" class="page hidden">
     <header>
       <svg class="icon rm-logo" viewBox="0 0 27.25 32">
         <title>RanchiMall</title>
@@ -173,7 +173,7 @@
             render.certificate(params.id)
           }
           break;
-        case 'offer_letters':
+        case 'internship_offers':
           getRef('search_offer_letters').focusIn()
           renderElem(getRef('issued_offer_list'), html`${getDocsOfType(true).map(cert => render.issuedCertCard(cert))}`)
           if (subPageId1 && params) {
@@ -288,7 +288,7 @@
       document.addEventListener('keydown', e => {
         if (e.key === '/') {
           e.preventDefault();
-          getRef(appState.currentPage === 'offer_letters' ? 'search_offer_letters' : 'search_certificates').focusIn()
+          getRef(appState.currentPage === 'internship_offers' ? 'search_offer_letters' : 'search_certificates').focusIn()
         }
       })
     }
