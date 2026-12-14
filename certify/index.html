@@ -454,6 +454,9 @@
     }
 
     floGlobals.validCerts = new Map()
+    const REVOKED_TXIDS = new Set([
+      "629e3282253791da9326a47dca4801d5bcc2108509554c2fe9f2a336a6b2ecf8",
+    ])
     function readTx() {
       const certificatesRead = floBlockchainAPI.readData(floGlobals.RM_CertificateIssuer_id, {
         sentOnly: true,
@@ -476,6 +479,7 @@
           ].sort((a, b) => b.tx.time - a.tx.time)
           for (const { tx, isOfferLetter, issuerId } of items) {
             const { time, txid } = tx;
+            if (REVOKED_TXIDS.has(txid)) continue;
             const floData = tx.data;
             let name, floId, certType, certPara = '', collegeInfo = ''
             let isNewer = true
